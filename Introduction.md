@@ -5,6 +5,8 @@
 
 Email id: 01fe23bme022@kletech.ac.in
 
+Date of Birth; 02/05/2005
+
 Contact:76769614
 
 Residential Address: Pittru Chaya Nilaya ,opposite palankar chawl ,Shivpur colony ,Near NTTF ,Dharwad -  580001
